@@ -1,3 +1,4 @@
+SELECT * FROM Users WHERE Name = "" or ""="" AND Pass ="" or ""=""
 # Contributor Covenant Code of Conduct
 
 ## Our Pledge
